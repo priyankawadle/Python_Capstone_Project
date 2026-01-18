@@ -1,5 +1,7 @@
 # Resume Screening and Role Matching Using NLP
-
+pick job description online and store in variable ,compare with candiadte resume 
+create ui as well  if possiable 
+create ppt 
 ## Introduction
 
 The **Resume Screening and Role Matching Using NLP** project focuses on building a data-driven system that automates and enhances the recruitment screening process. The solution leverages **Natural Language Processing (NLP)** and **Machine Learning (ML)** techniques to evaluate candidate resumes against job descriptions, generate fit scores, and provide explainable shortlisting recommendations.

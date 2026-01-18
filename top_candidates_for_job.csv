@@ -1,0 +1,21 @@
+candidate_id,candidate_name,primary_role,primary_domain,years_experience,highest_education,technical_skills_raw,fit_score,fit_category
+CND_100183,Candidate_183,Data Scientist,Data Science,8,LLM,"Tensorflow, Sql, Machine Learning, Python",77.98,High
+CND_104226,Candidate_4226,Data Scientist,Data Science,8,LLM,"Sql, Tensorflow, Python, Machine Learning",77.98,High
+CND_100225,Candidate_225,Data Scientist,Data Science,10,MBA,"Python, Machine Learning, Sql, Power Bi",75.36,High
+CND_102853,Candidate_2853,Data Scientist,Data Science,10,MBA,"Machine Learning, Sql, Power Bi, Tensorflow",75.36,High
+CND_103519,Candidate_3519,Data Scientist,Data Science,9,Masters,"Nlp, Sql, Python, Tensorflow",75.36,High
+CND_101350,Candidate_1350,Data Scientist,Data Science,7,LLM,"Python, Sql, Tensorflow, Machine Learning",74.98,High
+CND_100333,Candidate_333,Data Scientist,Data Science,10,Masters,"Python, Nlp, Tensorflow, Sql",74.52,High
+CND_100877,Candidate_877,Data Scientist,Data Science,10,MBA,"Tensorflow, Pandas, Python, Machine Learning",74.52,High
+CND_102236,Candidate_2236,Data Scientist,Data Science,8,LLM,"Sql, Nlp, Machine Learning, Tensorflow",74.52,High
+CND_102238,Candidate_2238,Data Scientist,Data Science,9,MBA,"Nlp, Machine Learning, Tensorflow, Sql",74.52,High
+CND_102244,Candidate_2244,Data Scientist,Data Science,10,LLM,"Tensorflow, Machine Learning, Python, Power Bi",74.52,High
+CND_103625,Candidate_3625,Data Scientist,Data Science,8,Masters,"Sql, Machine Learning, Power Bi, Python",74.52,High
+CND_103665,Candidate_3665,Data Scientist,Data Science,8,LLM,"Python, Nlp, Tensorflow, Machine Learning",74.52,High
+CND_104614,Candidate_4614,Data Scientist,Data Science,9,LLM,"Power Bi, Python, Sql, Tensorflow",74.52,High
+CND_102194,Candidate_2194,ML Engineer,Data Science,9,MBA,"Sql, Machine Learning, Tensorflow, Python",73.81,High
+CND_104403,Candidate_4403,Data Scientist,Data Science,10,Bachelors,"Python, Machine Learning, Tensorflow, Sql",73.81,High
+CND_100762,Candidate_762,Data Scientist,Data Science,10,Masters,"Pandas, Python, Tensorflow, Sql",73.69,High
+CND_101127,Candidate_1127,Data Scientist,Data Science,9,LLM,"Machine Learning, Python, Tensorflow, Pandas",73.69,High
+CND_101770,Candidate_1770,Data Scientist,Data Science,10,Masters,"Sql, Python, Pandas, Machine Learning",73.69,High
+CND_101911,Candidate_1911,Data Scientist,Data Science,8,Masters,"Power Bi, Sql, Python, Machine Learning",73.69,High
